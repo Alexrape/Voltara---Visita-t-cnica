@@ -1,0 +1,8 @@
+{
+  "name": "Voltara - Visita Técnica Fotovoltaica",
+  "description": "Herramienta técnica para el dimensionamiento de sistemas fotovoltaicos con recolección de datos en sitio y generación de reportes.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}

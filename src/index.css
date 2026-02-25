@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+  --color-voltara-bg: #0F071F;
+  --color-voltara-accent: #FF6B00;
+  --color-voltara-accent-light: #FFB347;
+  --color-voltara-card: #1A112E;
+  --color-voltara-border: rgba(255, 107, 0, 0.2);
+  
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  background-color: var(--color-voltara-bg);
+  color: white;
+  font-family: var(--font-sans);
+}
+
+/* Glassmorphism utility */
+.glass {
+  background: rgba(26, 17, 46, 0.7);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 107, 0, 0.1);
+}
+
+.input-field {
+  @apply w-full bg-voltara-bg border border-voltara-border rounded-lg p-3 text-white focus:outline-none focus:border-voltara-accent transition-colors;
+}
+
+.label-text {
+  @apply block text-sm font-medium text-gray-400 mb-1;
+}
+
+.section-title {
+  @apply text-xl font-bold text-voltara-accent mb-6 flex items-center gap-2;
+}
